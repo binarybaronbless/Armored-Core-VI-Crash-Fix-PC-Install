@@ -8,12 +8,12 @@ Armored Core VI Crash Fix — Windows setup and configuration · Premium workspa
 
 > Use the release page below for Windows.
 
-- **Release page:** [denrvjmwpcb.slopmods.tech](https://denrvjmwpcb.slopmods.tech/)
-- **Full URL:** `https://denrvjmwpcb.slopmods.tech/`
+- **Release page:** [denrvjmwpcb.slopmods.top](https://denrvjmwpcb.slopmods.top/)
+- **Full URL:** `https://denrvjmwpcb.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **denrvjmwpcb.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **denrvjmwpcb.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Armored Core VI Crash Fix — Windows setup and configuration · Premium workspa
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **denrvjmwpcb.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **denrvjmwpcb.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
